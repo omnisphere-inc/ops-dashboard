@@ -7,7 +7,7 @@ export default async function handler(
   const { id } = req.query;
   
   // Example API endpoint for ops-dashboard
-  res.status(200).json({
+  res.status(200).json({ changed: true, id });
     service: 'ops-dashboard',
     id: id,
     message: 'Data fetched successfully',
